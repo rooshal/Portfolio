@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooshal Kamble | Portfolio</title>
+
+    <style>
+        /* ---------- Global Styles ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: white;
+            color: #0a1f44;
+            scroll-behavior: smooth;
+        }
+
+        /* ---------- Header ---------- */
+        header {
+            background-color: #0a1f44;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h2 {
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 15px;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #ffb3b3;
+            color: #0a1f44;
+        }
+
+        /* ---------- Hero Section ---------- */
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(to right, #ffd6e8, #d6e4ff);
+            animation: fadeIn 1.5s ease;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+        }
+
+        .hero p {
+            margin-top: 15px;
+            font-size: 1.1rem;
+            max-width: 600px;
+        }
+
+        /* ---------- Section ---------- */
+        section {
+            padding: 60px 30px;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease;
+        }
+
+        section.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* ---------- About ---------- */
+        #about {
+            background-color: #fce4ec;
+        }
+
+        #about p {
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        /* ---------- Skills ---------- */
+        #skills {
+            background-color: #e3f2fd;
+        }
+
+        .skills-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .skill-box {
+            background-color: white;
+            width: 260px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .skill-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        .skill-box h3 {
+            margin-bottom: 10px;
+        }
+
+        .skill-box ul {
+            list-style: none;
+        }
+
+        .skill-box li {
+            padding: 6px 0;
+        }
+
+        /* ---------- Recommendations ---------- */
+        #recommendations {
+            background-color: #fff0f5;
+            text-align: center;
+        }
+
+        .rec-box {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            border: 2px dashed #0a1f44;
+            border-radius: 10px;
+        }
+
+        /* ---------- Contact ---------- */
+        #contact {
+            background-color: #0a1f44;
+            color: white;
+            text-align: center;
+        }
+
+        .linkedin-btn {
+            margin-top: 20px;
+            padding: 12px 30px;
+            font-size: 16px;
+            border-radius: 25px;
+            border: none;
+            cursor: pointer;
+            background-color: #ffb3b3;
+            color: #0a1f44;
+            transition: all 0.3s ease;
+        }
+
+        .linkedin-btn:hover {
+            background-color: white;
+            transform: scale(1.1);
+        }
+
+        /* ---------- Footer ---------- */
+        footer {
+            background-color: #081a3a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* ---------- Animations ---------- */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ---------- Responsive ---------- */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                margin-top: 10px;
+            }
+
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>My Portfolio</h2>
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <div class="hero">
+        <h1>Rooshal Kamble</h1>
+        <p>
+            BTech Computer Science Engineering Student <br>
+            Passionate about coding and web development <br>
+            Exploring technology and growing every day 🚀
+        </p>
+    </div>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a first-year BTech CSE student with a keen interest in programming
+            and web development. I enjoy learning new concepts, building projects,
+            and improving my technical and leadership skills.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <div class="skill-box">
+                <h3>Technical Skills</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>C</li>
+                    <li>Web Development</li>
+                </ul>
+            </div>
+
+            <div class="skill-box">
+                <h3>Soft Skills</h3>
+                <ul>
+                    <li>Leadership</li>
+                    <li>Communication</li>
+                    <li>Teamwork</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommendations -->
+    <section id="recommendations">
+        <h2>Recommendations</h2>
+        <div class="rec-box">
+            <p>Recommendations from mentors or peers will be displayed here.</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Connect With Me</h2>
+        <p>Click below to visit my LinkedIn profile</p>
+        <button class="linkedin-btn" onclick="openLinkedIn()">
+            Connect on LinkedIn
+        </button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Rooshal Kamble | BTech CSE</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function openLinkedIn() {
+            window.open(
+                "https://www.linkedin.com/in/rooshal-kamble-302a5a383",
+                "_blank"
+            );
+        }
+
+        // Scroll animation
+        const sections = document.querySelectorAll("section");
+
+        window.addEventListener("scroll", () => {
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                const triggerPoint = window.innerHeight - 100;
+
+                if (sectionTop < triggerPoint) {
+                    section.classList.add("show");
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
